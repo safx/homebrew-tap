@@ -1,26 +1,26 @@
 class McpBacklogServer < Formula
   desc "Model Context Protocol server for Backlog API"
   homepage "https://github.com/safx/backlog-mcp-server-rust"
-  version "0.1.6"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/mcp-backlog-server-v0.1.6-aarch64-macos.tar.gz"
-      sha256 "5453c7cc9295de0418b7104012f8492aad05987ef21496bf25e3fd57d1afb5fe"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-aarch64-macos.tar.gz"
+      sha256 "744b0e33cdebce50427749836b3c0e515156c033a4a76a187bca7310c520516d"
     else
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/mcp-backlog-server-v0.1.6-x86_64-macos.tar.gz"
-      sha256 "92f842adb51ce5d5777fea9a9bc412dd02035987de0268579b6904cf1c952db6"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-x86_64-macos.tar.gz"
+      sha256 "0c57782099da045deeb4271e7aef18fe5a7905a34fbeaf534c8e263aa8d95894"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/mcp-backlog-server-v0.1.6-aarch64-linux.tar.gz"
-      sha256 "523b7535f708553f4310923fdcf9085fcaaff828569500ae466f872d78cc2972"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-aarch64-linux.tar.gz"
+      sha256 "9112109c4cc8e87b9c7d141fc999c135bec9300d2ef2b7d1aa143b3eca10c6fc"
     else
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/mcp-backlog-server-v0.1.6-x86_64-linux.tar.gz"
-      sha256 "8b2f2726e07f8faf8fc0e79eb13d4bfd6dfa822aef16aad47cb4d1bfa637cd75"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-x86_64-linux.tar.gz"
+      sha256 "1c517294e3aa58c89e46f037a40ddb339e423c287f9504e396645affc9805267"
     end
   end
 

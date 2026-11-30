@@ -1,26 +1,26 @@
 class Blg < Formula
   desc "Command-line interface for Backlog API"
   homepage "https://github.com/safx/backlog-mcp-server-rust"
-  version "0.1.6"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/blg-v0.1.6-aarch64-macos.tar.gz"
-      sha256 "476f860b36dece9b2f903db9d136ac5e98b3c7c9f53384d06410f819e7c96bad"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-aarch64-macos.tar.gz"
+      sha256 "dccf12e59eb9dc70e34ae10a8e131f801c17ede845675bb6e312c788fb242ede"
     else
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/blg-v0.1.6-x86_64-macos.tar.gz"
-      sha256 "701015da8dab9a0356a0c868d8551f1ab97f8ed81f32aced57b247f7dc9cc05f"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-x86_64-macos.tar.gz"
+      sha256 "2230dfe7898aeebacea5058ef5f179adecafd6bfceff7af7acf0e1013385aef2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/blg-v0.1.6-aarch64-linux.tar.gz"
-      sha256 "bb13de04b7d96f6402c13915f142262f46e5b7851ed37e46462abae037fcdf04"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-aarch64-linux.tar.gz"
+      sha256 "2ea82a4ced402e1a58e546dda639453ddc78edea6aed4498a27b07d1b8bd6d23"
     else
-      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.1.6/blg-v0.1.6-x86_64-linux.tar.gz"
-      sha256 "8ac51d3d977dd702522bba7f0a7a9960983334e5ffb7effd497bbf27770c3c2a"
+      url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-x86_64-linux.tar.gz"
+      sha256 "9e9a9e0d807b1712e11b9068d93ec71e7ecd8e96c8bbb76bd3b0cae9f3f13067"
     end
   end
 
