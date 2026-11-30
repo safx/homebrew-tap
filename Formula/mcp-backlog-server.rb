@@ -7,20 +7,20 @@ class McpBacklogServer < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-aarch64-macos.tar.gz"
-      sha256 "744b0e33cdebce50427749836b3c0e515156c033a4a76a187bca7310c520516d"
+      sha256 "c2c9dfa95cd969dfc61bd8449b1205a889c7944e4b542df403f950be6cc992ca"
     else
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-x86_64-macos.tar.gz"
-      sha256 "0c57782099da045deeb4271e7aef18fe5a7905a34fbeaf534c8e263aa8d95894"
+      sha256 "d965899149fe790768b3e00d6844e0ce6f0e3f52a56493e3efe8792eb15f0cfe"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-aarch64-linux.tar.gz"
-      sha256 "9112109c4cc8e87b9c7d141fc999c135bec9300d2ef2b7d1aa143b3eca10c6fc"
+      sha256 "a9def51b17714a8290acbbad774b86229e390eb8621798e7a9e7c35a1d31fb7b"
     else
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/mcp-backlog-server-v0.2.0-x86_64-linux.tar.gz"
-      sha256 "1c517294e3aa58c89e46f037a40ddb339e423c287f9504e396645affc9805267"
+      sha256 "3bc772750e62c880af7467a75b0719a3ad2cc52b09286ad4bdc5063a954806ac"
     end
   end
 

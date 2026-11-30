@@ -7,20 +7,20 @@ class Blg < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-aarch64-macos.tar.gz"
-      sha256 "dccf12e59eb9dc70e34ae10a8e131f801c17ede845675bb6e312c788fb242ede"
+      sha256 "39c03a642e952e13eb364e006aeb55601e46c24cefc0e1fbf9cd6cf5cf503668"
     else
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-x86_64-macos.tar.gz"
-      sha256 "2230dfe7898aeebacea5058ef5f179adecafd6bfceff7af7acf0e1013385aef2"
+      sha256 "0c0d16bb23a94f4412a8aff772293a38c54d14f4e2b590764b4092d1948629be"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-aarch64-linux.tar.gz"
-      sha256 "2ea82a4ced402e1a58e546dda639453ddc78edea6aed4498a27b07d1b8bd6d23"
+      sha256 "bee7f5d5c1d1950a974bcef96d55b6fe2f49c041225ca4ed2050da8944328d42"
     else
       url "https://github.com/safx/backlog-mcp-server-rust/releases/download/v0.2.0/blg-v0.2.0-x86_64-linux.tar.gz"
-      sha256 "9e9a9e0d807b1712e11b9068d93ec71e7ecd8e96c8bbb76bd3b0cae9f3f13067"
+      sha256 "445f3bb1e759d5f2b6b4cd0469e696f14320ce253d1ad079e805bca4a5970579"
     end
   end
 
